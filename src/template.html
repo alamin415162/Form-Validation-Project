@@ -1,20 +1,29 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Restaurant Page</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Form Validation</title>
 </head>
+
 <body>
-    <header>
-        <nav id="head">
-            <button id="home">Home</button>
-            <button id="menu">Menu</button>
-            <button id="about">About</button>
-        </nav>
-    </header>
-    <div id="content">
-        
-    </div>
+  <h1>Form Validation</h1>
+  <form id="myForm" action="http://127.0.0.1:5500/src/template.html?Country=et" novalidate>
+    <label><span>Enter Your Email</span> <input type="email" id="myEmail" required/> <span id="emailError"></span></label>
+    <label><span>Postal Code</span>
+      <select name="Country" id="myCountry">
+        <option value="et">Ethiopia</option>
+        <option value="ch">China</option>
+        <option value="fr">France</option>
+        <option value="jp">Japan</option>
+      </select></label>
+    <label> <input type="text" id="postalCode" required/> <span id="postalCodeError"></span></label>
+    <label><span>Enter Password</span><input type="password" id="myPassword" required minlength="8"/> <span id="passwordError"></span></label>
+    <label><span>Confirm Password</span><input type="password" id="confirmPassword" required minlength="8"/> <span id="passwordConfirmError"></span></label>
+    <button type="submit" id="submit">Log In</button>
+  </form>
+
 </body>
+
 </html>

@@ -1,2 +1,2 @@
-# Restaurant-Page
-The Third Project from the Odin full-stack JavaScript Curricululm
+# Form Validation
+A Project from the Odin full-stack JavaScript Curricululm

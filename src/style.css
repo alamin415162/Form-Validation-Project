@@ -1,0 +1,28 @@
+#myForm{
+    display: grid;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 200px 200px 200px;
+    align-items: center;
+    justify-content: center;
+
+}
+#submit{
+    height: 45px;
+    width: 70px;
+}
+h1{
+    text-align: center;
+}
+
+#postal{
+    margin-top: 20px;
+}
+
+input:invalid{
+    border: 1px solid red;
+    color: teal;
+}
+
+input:valid{
+    border: green;
+}
